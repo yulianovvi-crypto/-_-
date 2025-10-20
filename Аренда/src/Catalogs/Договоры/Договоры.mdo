@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04026903-bee3-4086-884a-d449d135e752">
+  <producedTypes>
+    <objectType typeId="593213e6-f32c-4390-935d-1c50ea4ac7c0" valueTypeId="ac576af1-a356-4078-b0a8-98874e959b55"/>
+    <refType typeId="51da2f0b-1ccb-4f15-8b5c-b4db3a66121d" valueTypeId="6240e552-aaab-4826-915a-e9df9a9c8b2f"/>
+    <selectionType typeId="19cb5e6e-eae0-441a-a8ec-44c1c7b8ab0d" valueTypeId="aed0cf30-1266-4875-9a46-21f6ef0c5933"/>
+    <listType typeId="77202ec7-5c94-4a1e-8d7b-1f8228fbbba2" valueTypeId="efede5b7-6e11-44ee-b0f9-a69dae5537b0"/>
+    <managerType typeId="1bc25cb4-af85-4546-b6e4-e89d3208f16d" valueTypeId="908c1828-ff4a-431d-b20e-a4e7fc20115f"/>
+  </producedTypes>
+  <name>Договоры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Договоры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Договоры.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Договоры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Договор</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
